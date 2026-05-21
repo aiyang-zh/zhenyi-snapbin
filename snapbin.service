@@ -1,0 +1,15 @@
+[Unit]
+Description=SnapBin — Self-hosted paste sharing
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/.openclaw/workspace/snapbin
+ExecStart=/usr/bin/node /root/.openclaw/workspace/snapbin/server.js
+Restart=always
+RestartSec=3
+Environment=PORT=3000
+Environment=HOST=0.0.0.0
+
+[Install]
+WantedBy=multi-user.target

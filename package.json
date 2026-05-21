@@ -1,0 +1,38 @@
+{
+  "name": "snapbin",
+  "version": "1.0.0",
+  "description": "Self-hosted pastebin — paste code, get a share link. Zero config, zero database.",
+  "main": "server.js",
+  "bin": {
+    "snapbin": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "pastebin",
+    "snippet",
+    "sharing",
+    "code",
+    "clipboard",
+    "self-hosted",
+    "developer-tools"
+  ],
+  "author": "aiyang-zh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aiyang-zh/zhenyi-snapbin"
+  },
+  "homepage": "https://github.com/aiyang-zh/zhenyi-snapbin#readme",
+  "bugs": {
+    "url": "https://github.com/aiyang-zh/zhenyi-snapbin/issues"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "files": [
+    "server.js",
+    "README.md"
+  ]
+}
